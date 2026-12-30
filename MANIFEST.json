@@ -1,13 +1,7 @@
 {
   "scope": "Hardware enablement repository; personal configuration removed",
-  "regular_file_bytes": 49802754,
+  "regular_file_bytes": 49802801,
   "files": [
-    {
-      "path": ".gitignore",
-      "type": "file",
-      "bytes": 59,
-      "sha256": "c536f636637ed73f417069fb0ca41e1342eccd1c5f840d89d5cb8148b2d250f1"
-    },
     {
       "path": "DOWNLOADS-AND-PROVENANCE.md",
       "type": "file",
@@ -2333,8 +2327,8 @@
     {
       "path": "scripts/README.md",
       "type": "file",
-      "bytes": 1555,
-      "sha256": "2edf6bed79c6714790a5258171ee96b729b51238d9be0eedc656002a15907ee9"
+      "bytes": 1661,
+      "sha256": "2eb944179b4248bf0d5a1f40d3449980a5e91c54e924df2985c6a37bcaaa77b5"
     },
     {
       "path": "scripts/check-83n3-fingerprint",
